@@ -14,4 +14,4 @@ Currently building and operating production AI agents at **Inspiria** with Pytho
 - **Clarity:** Code is written to be read and maintained by engineers.
 - **Automation:** Anything repetitive becomes a Python or Bash script.
 
-[LinkedIn](https://www.linkedin.com/in/joaooapolinario/)
+[LinkedIn](https://www.linkedin.com/in/joaooapolinario/) · [Portfolio](https://joaooapolinario.vercel.app)
